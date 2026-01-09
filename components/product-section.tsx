@@ -23,7 +23,7 @@ export default function ProductSection() {
         <div>
           {/* Main Image */}
           <div className="border border-gray-200 rounded-lg p-4 mb-4 bg-white ">
-            <div className="relative w-[500px] h-[400px]">
+            <div className="relative aspect-square">
               <Image
                 src={productImages[selectedImage] || "/placeholder.svg"}
 
