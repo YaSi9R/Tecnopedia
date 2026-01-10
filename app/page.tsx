@@ -3,6 +3,7 @@ import Header from "@/components/header"
 import Breadcrumb from "@/components/breadcrumb"
 import ProductSection from "@/components/product-section"
 import Footer from "@/components/footer"
+import ArticlesSection from "@/components/articles-section"
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <main className="flex-1">
         <Breadcrumb />
         <ProductSection />
+        <ArticlesSection />
       </main>
       <Footer />
     </div>
